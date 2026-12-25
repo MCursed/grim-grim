@@ -4,9 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Grim & Grim</title>
+    <title>Грим та Грім / G&G</title>
     <meta name="description"
-        content="Responsive landing page for a Ukrainian rock band. Built with HTML, CSS and JavaScript. Features slider, lightbox, contact form and responsive design.">
+        content="Адаптивний лендинг для українського рок-гурту «Грим та Грім». Слайдер, лайтбокс, форма зворотного зв’язку та замовлення квитків.">
     <link rel="preload" as="image" href="./img/hero/bg-cover.webp" fetchpriority="high">
     <link rel="apple-touch-icon" sizes="180x180" href="./img/favicon/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="./img/favicon/favicon-32x32.png">
@@ -26,7 +26,7 @@
 
             <a class="header__logo" href="#!">G&G</a>
             <!--burger btn-->
-            <button type="button" class="nav__btn" aria-label="Open menu">
+            <button type="button" class="nav__btn" aria-label="Відкрити меню">
                 <span class="nav__btn-icon"></span>
             </button>
 
@@ -42,7 +42,7 @@
                     <!--second item-->
                     <li class="header__nav-item">
                         <a class="header__nav-link" href="#events">
-                            Концерты
+                            Концерти
                         </a>
                     </li>
                     <!--third item-->
@@ -77,7 +77,7 @@
                     <!--second item-->
                     <li class="mobile__nav-item">
                         <a class="mobile__nav-link" href="#events">
-                            Концерты
+                            Концерти
                         </a>
                     </li>
                     <!--third item-->
@@ -103,23 +103,23 @@
     <section class="hero">
         <div class="container">
             <h1 class="hero__title">
-                Гурт &lt;&lt;Грим та Грім&gt;&gt;
+                Гурт «Грим та Грім»
             </h1>
 
 
             <div class="hero__content">
                 <p class="hero__text">
-                    Справжній український рок який, гуркоче в серці.
+                    Справжній український рок, який гуркоче в серці.
 
                 </p>
                 <p class="hero__text">
-                    &lt;Грим та Грім&gt; - це поєднання <span class="hero__highlight">потужних</span> гітарніх
-                    рифів,чесних текстів і вибухової енергії сцени.
+                    «Грим та Грім» — це поєднання <span class="hero__highlight">потужних</span> гітарних
+                    рифів, чесних текстів і вибухової енергії сцени.
                     Ми граємо для тих, хто цінує живий звук, свободу та силу музики.
 
                 </p>
                 <p class="hero__text">
-                    <span class="hero__highlight">Наші концерти</span> — це завжди контакт з залом, драйв і емоції.
+                    <span class="hero__highlight">Наші концерти</span> — це завжди контакт із залом, драйв і емоції.
                     Приєднуйся до нас на найближчих виступах і
                     відчуй цей саунд наживо!
 
@@ -153,35 +153,39 @@
                         </thead>
                         <tbody class="events__grid">
                             <tr class="events__row">
-                                <td data-label="Місто / Заклад">Київ - Docker G Pub</td>
+                                <td data-label="Місто / Заклад">Київ — Docker G Pub</td>
                                 <td data-label="Вартість квитка">250</td>
                                 <td data-label="Дата і час">25.10.2025, 19:00</td>
                                 <td>
-                                    <a href="#!" class="events__btn">Замовити квиток</a>
+                                    <button type="button" class="events__btn"
+                                        aria-label="Замовити квиток — Київ, 25.10.2025">Замовити квиток</button>
                                 </td>
                             </tr>
                             <tr>
-                                <td data-label="Місто / Заклад">Львів - !FESTrepublic</td>
+                                <td data-label="Місто / Заклад">Львів — !FESTrepublic</td>
                                 <td data-label="Вартість квитка">400</td>
                                 <td data-label="Дата і час">01.11.2025, 20:00</td>
                                 <td>
-                                    <a href="#!" class="events__btn">Замовити квиток</a>
+                                    <button type="button" class="events__btn"
+                                        aria-label="Замовити квиток — Львів, 01.11.2025">Замовити квиток</button>
                                 </td>
                             </tr>
                             <tr>
-                                <td data-label="Місто / Заклад">Одеса - Зелений театр</td>
+                                <td data-label="Місто / Заклад">Одеса — Зелений театр</td>
                                 <td data-label="Вартість квитка">700</td>
                                 <td data-label="Дата і час">09.11.2025, 19:30</td>
                                 <td>
-                                    <a href="#!" class="events__btn">Замовити квиток</a>
+                                    <button type="button" class="events__btn"
+                                        aria-label="Замовити квиток — Одеса, 09.11.2025">Замовити квиток</button>
                                 </td>
                             </tr>
                             <tr>
-                                <td data-label="Місто / Заклад">Харків - ArtZavod</td>
+                                <td data-label="Місто / Заклад">Харків — ArtZavod</td>
                                 <td data-label="Вартість квитка">500</td>
                                 <td data-label="Дата і час">16.11.2025, 19:00</td>
                                 <td>
-                                    <a href="#!" class="events__btn">Замовити квиток</a>
+                                    <button type="button" class="events__btn"
+                                        aria-label="Замовити квиток — Харків, 16.11.2025">Замовити квиток</button>
                                 </td>
                             </tr>
 
@@ -195,21 +199,21 @@
 
         <div class="ticket-popup">
             <div class="ticket-popup__content">
-                <span class="ticket-popup__close">&times;</span>
+                <button type="button" class="ticket-popup__close" aria-label="Закрити вікно">×</button>
                 <h3>Замовити квиток</h3>
                 <p>Концерт: <span class="popup-event-name"></span></p>
                 <label>Кількість квитків:
                     <input type="number" min="1" value="1" id="ticket-quantity">
                 </label>
                 <p>Ціна: <span id="ticket-price">500</span> грн</p>
-                <button id="buy-ticket">Купити</button>
+                <button id="buy-ticket" type="button">Купити</button>
             </div>
         </div>
 
         <!--members-->
         <section class="members" id="members">
             <div class="container">
-                <h2 class="members__title">Участники гурту</h2>
+                <h2 class="members__title">Учасники гурту</h2>
 
                 <!-- Splide -->
                 <div class="splide members-splide">
@@ -223,7 +227,7 @@
                                         <img class="members__card-img" src="./img/members/card-1.webp"
                                             alt="Максим — гітарист гурту" width="300" height="168">
                                     </a>
-                                    <h3 class="members__card-name">Максим - гітара</h3>
+                                    <h3 class="members__card-name">Максим — гітара</h3>
                                 </article>
                             </li>
 
@@ -235,7 +239,7 @@
                                         <img class="members__card-img" src="./img/members/card-2.webp"
                                             alt="Олена — вокалістка гурту" width="225" height="225">
                                     </a>
-                                    <h3 class="members__card-name">Олена - вокал</h3>
+                                    <h3 class="members__card-name">Олена — вокал</h3>
                                 </article>
                             </li>
                             <!--third card-->
@@ -246,7 +250,7 @@
                                         <img class="members__card-img" src="./img/members/card-3.webp"
                                             alt="Тарас — ударник гурту" width="492" height="720">
                                     </a>
-                                    <h3 class="members__card-name">Тарас - барабани</h3>
+                                    <h3 class="members__card-name">Тарас — барабани</h3>
                                 </article>
                             </li>
                             <!--fourth card-->
@@ -257,7 +261,7 @@
                                         <img class="members__card-img" src="./img/members/card-4.webp"
                                             alt="Максим — гітарист гурту" width="1024" height="1024">
                                     </a>
-                                    <h3 class="members__card-name">Максим - гітара</h3>
+                                    <h3 class="members__card-name">Максим — гітара</h3>
                                 </article>
                             </li>
                             <!--fifth card-->
@@ -268,7 +272,7 @@
                                         <img class="members__card-img" src="./img/members/card-5.webp"
                                             alt="Олена — вокалістка гурту" width="203" height="249">
                                     </a>
-                                    <h3 class="members__card-name">Олена - вокал</h3>
+                                    <h3 class="members__card-name">Олена — вокал</h3>
                                 </article>
                             </li>
                             <!--sixth card-->
@@ -279,7 +283,7 @@
                                         <img class="members__card-img" src="./img/members/card-3.webp"
                                             alt="Тарас — ударник гурту" width="492" height="720">
                                     </a>
-                                    <h3 class="members__card-name">Тарас - барабани</h3>
+                                    <h3 class="members__card-name">Тарас — барабани</h3>
                                 </article>
                             </li>
                             <!--seventh card-->
@@ -290,7 +294,7 @@
                                         <img class="members__card-img" src="./img/members/card-7.webp"
                                             alt="Максим — гітарист гурту" width="1024" height="1024">
                                     </a>
-                                    <h3 class="members__card-name">Максим - гітара</h3>
+                                    <h3 class="members__card-name">Максим — гітара</h3>
                                 </article>
                             </li>
                             <!--eighth card-->
@@ -301,7 +305,7 @@
                                         <img class="members__card-img" src="./img/members/card-8.webp"
                                             alt="Олена — вокалістка гурту">
                                     </a>
-                                    <h3 class="members__card-name">Олена - вокал</h3>
+                                    <h3 class="members__card-name">Олена — вокал</h3>
                                 </article>
                             </li>
                             <!--ninth card-->
@@ -312,13 +316,13 @@
                                         <img class="members__card-img" src="./img/members/card-3.webp"
                                             alt="Тарас — ударник гурту" width="194" height="259">
                                     </a>
-                                    <h3 class="members__card-name">Тарас - барабани</h3>
+                                    <h3 class="members__card-name">Тарас — барабани</h3>
                                 </article>
                             </li>
                         </ul>
                     </div>
                     <div class="members__slider-controls">
-                        <button class="members__arrow-prev">
+                        <button class="members__arrow-prev" type="button">
                             <span class="visually-hidden">Попередній слайд</span>
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
                                 class="size-6">
@@ -328,7 +332,7 @@
                             </svg>
 
                         </button>
-                        <button class="members__arrow-next">
+                        <button class="members__arrow-next" type="button">
                             <span class="visually-hidden">Наступний слайд</span>
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
                                 class="size-6">
@@ -366,18 +370,19 @@
                             фестивалів.
                             Наша музика — це поєднання традиційного року з сучасними елементами, що робить її унікальною
                             та
-                            впізнаваною. Ми не боїмось експериментувати з звуком, додаючи електронні елементи або
+                            впізнаваною. Ми не боїмось експериментувати зі звуком, додаючи електронні елементи або
                             народні
                             інструменти.
                         </p>
                     </div>
-                    <img class="history__img" src="./img/history/history-concert.webp" alt="Concert__photo">
+                    <img class="history__img" src="./img/history/history-concert.webp"
+                        alt="Концерт гурту «Грим та Грім»">
                 </div>
                 <p class="history__text">
-                    Кожен наш виступ це не просто концерт, а справжня подія, де ми ділимося своєю енергією з
+                    Кожен наш виступ — це не просто концерт, а справжня подія, де ми ділимося своєю енергією з
                     глядачами
-                    та створюємо неповторну атмосферу. Ми
-                    віримо, що музика має силу об'єднувати людей, створювати спільноти та надихати на зміни.
+                    та створюємо неповторну атмосферу.
+                    Ми віримо, що музика має силу об'єднувати людей, створювати спільноти та надихати на зміни.
                 </p>
                 <p class="history__text">
                     Наш колектив складається з досвідчених музикантів, кожен з яких привносить свій унікальний
@@ -393,10 +398,10 @@
         <section class="contact" id="contacts">
             <div class="container">
                 <h2 class="contact__title">
-                    Зв'яжись з нами
+                    Напиши нам
                 </h2>
                 <p class="contact__text">
-                    Хочеш заказати виступ або маєш питання? Пиши!
+                    Хочеш замовити виступ або маєш питання? Пиши!
                 </p>
 
                 <div class="contact__content">
@@ -422,7 +427,7 @@
                         <!-- message -->
                         <label class="contact__label" for="message">Повідомлення</label>
                         <textarea class="contact__textarea" id="message" name="message" rows="5"
-                            placeholder="Розкажіть про себе" required></textarea>
+                            placeholder="Розкажи про себе" required></textarea>
 
                         <!-- btn -->
                         <button class="contact__btn" type="submit">Відправити</button>
@@ -436,7 +441,7 @@
                             <img src="./img/map/map-preview.webp" alt="Карта розташування офісу G&G"
                                 class="contact__map-img">
 
-                            <button class="map-preview__btn">
+                            <button class="map-preview__btn" type="button">
                                 Відкрити карту
                             </button>
                         </div>
@@ -449,7 +454,7 @@
     <footer class="footer">
         <div class="container">
             <div class="footer__top">
-                <p>© 2025 Грим та Грім. Всі права захищені.</p>
+                <p>© 2025 Грим та Грім. Усі права захищені.</p>
                 <div class="footer__socials">
                     <a href="#!" class="footer__link">Instagram</a>
                     <a href="#!" class="footer__link">YouTube</a>
